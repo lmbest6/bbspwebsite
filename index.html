@@ -156,33 +156,33 @@
 </head>
 <body>
 
-<!-- RUN FOR RECOVERY POPUP -->
+<!-- YEAR-END QCO POPUP -->
 <div id="rfr-popup-overlay">
-  <div id="rfr-popup" role="dialog" aria-modal="true" aria-label="Run for Recovery 5K Turkey Trot">
+  <div id="rfr-popup" role="dialog" aria-modal="true" aria-label="Arizona tax credit giving">
     <div id="rfr-popup-header">
       <button id="rfr-popup-close" aria-label="Close">&times;</button>
-      <div class="popup-eyebrow">&#127939; Signature Event</div>
-      <h2>Run for<br><span>Recovery</span></h2>
+      <div class="popup-eyebrow">Year-End Giving &middot; AZ Tax Credit</div>
+      <h2>Give It.<br><span>Get It Back.</span></h2>
     </div>
     <div id="rfr-popup-body">
       <div class="popup-details">
         <div class="popup-detail">
-          <div class="popup-detail-label">Date</div>
-          <div class="popup-detail-val">November 26, 2026</div>
+          <div class="popup-detail-label">QCO Code</div>
+          <div class="popup-detail-val">22415</div>
         </div>
         <div class="popup-detail">
-          <div class="popup-detail-label">Time</div>
-          <div class="popup-detail-val">8:00 AM</div>
+          <div class="popup-detail-label">Single</div>
+          <div class="popup-detail-val">Up to $506</div>
         </div>
         <div class="popup-detail">
-          <div class="popup-detail-label">Location</div>
-          <div class="popup-detail-val">11042 N 24th Ave, Suite 104</div>
+          <div class="popup-detail-label">Married</div>
+          <div class="popup-detail-val">Up to $1,009</div>
         </div>
       </div>
-      <p>Lace up for our 5K Turkey Trot &mdash; free to run or walk and raise funds for free recovery programming, peer support, and sober living. Come move, come cheer, come be part of the movement.</p>
+      <p>Arizona taxpayers can give to The Barbell Saves Project and claim a dollar-for-dollar credit on their state return. Your gift keeps fitness, peer support and recovery housing free for people in recovery.</p>
       <div class="popup-actions">
-        <a href="https://bbsturkeytrot.givesmart.com" target="_blank" rel="noopener" class="popup-btn-primary">&#127939;&nbsp; Register Now</a>
-        <a href="run-for-recovery.html" class="popup-btn-secondary">Learn More &rarr;</a>
+        <a href="https://igfn.us/form/Rc6W1g" target="_blank" rel="noopener" class="popup-btn-primary">Claim Your Tax Credit</a>
+        <a href="run-for-recovery.html" class="popup-btn-secondary">See the Run Recap &rarr;</a>
       </div>
     </div>
   </div>
@@ -203,7 +203,7 @@
     <li><a href="team.html">Team</a></li>
     <li><a href="get-involved.html">Get Involved</a></li>
     <li><a href="shop.html">Shop</a></li>
-    <li><a href="get-involved.html#donate" class="nav-donate">Donate</a></li><li><a href="run-for-recovery.html" class="nav-donate" style="background:var(--teal-bright)!important">&#127939; Run for Recovery</a></li>
+    <li><a href="get-involved.html#donate" class="nav-donate">Donate</a></li><li><a href="get-involved.html#qco" class="nav-donate" style="background:var(--teal-bright)!important;white-space:nowrap">AZ Tax Credit</a></li>
   </ul>
 </nav>
 
@@ -434,23 +434,23 @@
 <script src="script.js"></script>
 <script>
   (function() {
-    if (!sessionStorage.getItem('rfrPopupSeen')) {
+    if (!sessionStorage.getItem('qcoPopupSeen')) {
       var overlay = document.getElementById('rfr-popup-overlay');
       setTimeout(function() { overlay.classList.add('active'); }, 1200);
       document.getElementById('rfr-popup-close').addEventListener('click', function() {
         overlay.classList.remove('active');
-        sessionStorage.setItem('rfrPopupSeen', '1');
+        sessionStorage.setItem('qcoPopupSeen', '1');
       });
       overlay.addEventListener('click', function(e) {
         if (e.target === overlay) {
           overlay.classList.remove('active');
-          sessionStorage.setItem('rfrPopupSeen', '1');
+          sessionStorage.setItem('qcoPopupSeen', '1');
         }
       });
       document.addEventListener('keydown', function(e) {
         if (e.key === 'Escape') {
           overlay.classList.remove('active');
-          sessionStorage.setItem('rfrPopupSeen', '1');
+          sessionStorage.setItem('qcoPopupSeen', '1');
         }
       });
     }

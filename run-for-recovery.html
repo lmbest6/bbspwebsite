@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Run for Recovery 5K Turkey Trot — November 26th | Barbell Saves Project</title>
-<meta name="description" content="Join us November 26th at 8 AM for the Run for Recovery 5K Turkey Trot at 11042 N 24th Ave, Phoenix. Free entry. Register at bbsturkeytrot.givesmart.com.">
+<title>Run for Recovery 5K 2026 Recap + AZ Tax Credit | Barbell Saves Project</title>
+<meta name="description" content="Photos from the 8th annual Run for Recovery 5K Turkey Trot in Phoenix. Thank you for showing up. Keep the momentum going with a QCO gift: Arizona tax credit code 22415.">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;600;700;800;900&family=Barlow:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <style>
@@ -20,7 +20,7 @@
   .event-hero-bg {
     position: absolute;
     inset: 0;
-    background-image: url("images/services-group-warmup.jpg");
+    background-image: url("images/rfr-2026/group-start.jpg");
     background-size: cover;
     background-position: center 35%;
     filter: brightness(0.38) saturate(0.8);
@@ -297,7 +297,7 @@
     content: "";
     position: absolute;
     inset: 0;
-    background-image: url("images/services-group-warmup.jpg");
+    background-image: url("images/rfr-2026/group-start.jpg");
     background-size: cover;
     background-position: center 50%;
     filter: brightness(0.12) saturate(0.6);
@@ -382,6 +382,35 @@
     .tagline-band p { font-size: 1rem; letter-spacing: 0.12em; }
     .event-partners { padding: 60px 24px; }
   }
+
+  /* ── 2026 RECAP ── */
+  .recap-gallery { background: var(--iron, #111); padding: 96px 52px; }
+  .recap-inner { max-width: 1240px; margin: 0 auto; }
+  .recap-grid { display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: 220px; gap: 10px; margin-top: 40px; }
+  .recap-grid a { display: block; overflow: hidden; background: #000; }
+  .recap-grid img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s, opacity .4s; opacity: .92; }
+  .recap-grid a:hover img { transform: scale(1.04); opacity: 1; }
+  .recap-grid .wide { grid-column: span 2; }
+  .recap-grid .tall { grid-row: span 2; }
+  .recap-grid .big { grid-column: span 2; grid-row: span 2; }
+  .recap-lb { position: fixed; inset: 0; background: rgba(0,0,0,.92); display: none; align-items: center; justify-content: center; z-index: 9999; cursor: zoom-out; }
+  .recap-lb.on { display: flex; }
+  .recap-lb img { max-width: 92vw; max-height: 88vh; }
+  .qco-recap { background: #f4f6f5; padding: 96px 52px; border-top: 4px solid var(--teal, #0c7675); }
+  .qco-recap-inner { max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: 1.3fr 1fr; gap: 56px; align-items: center; }
+  .qco-recap p { font-size: 1.05rem; line-height: 1.75; color: #555; font-weight: 300; margin: 18px 0 0; }
+  .qco-recap p strong { color: var(--iron, #111); font-weight: 600; }
+  .qco-card { background: var(--iron, #111); color: #fff; padding: 40px 36px; }
+  .qco-card .qrow { display: flex; justify-content: space-between; border-bottom: 1px solid rgba(255,255,255,.12); padding: 14px 0; font-family: "Barlow Condensed", sans-serif; text-transform: uppercase; letter-spacing: .08em; }
+  .qco-card .qrow span:first-child { color: rgba(255,255,255,.55); font-size: .85rem; }
+  .qco-card .qrow span:last-child { font-weight: 800; font-size: 1.15rem; }
+  .qco-card .btn-primary { width: 100%; justify-content: center; margin-top: 28px; }
+  .qco-fine { font-size: .78rem !important; color: rgba(255,255,255,.4) !important; margin-top: 14px !important; line-height: 1.5 !important; }
+  @media (max-width: 900px) {
+    .recap-gallery, .qco-recap { padding: 64px 20px; }
+    .recap-grid { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 160px; }
+    .qco-recap-inner { grid-template-columns: 1fr; gap: 32px; }
+  }
 </style>
 </head>
 <body>
@@ -401,7 +430,7 @@
     <li><a href="team.html">Team</a></li>
     <li><a href="get-involved.html">Get Involved</a></li>
     <li><a href="shop.html">Shop</a></li>
-    <li><a href="run-for-recovery.html" class="nav-donate" style="background:var(--teal-bright)!important">&#127939; Run for Recovery</a></li>
+    <li><a href="get-involved.html#qco" class="nav-donate" style="background:var(--teal-bright)!important;white-space:nowrap">AZ Tax Credit</a></li>
   </ul>
 </nav>
 
@@ -414,137 +443,97 @@
       <div class="event-presented-rule"></div>
       <span>The Barbell Saves Project</span>
       &nbsp;&middot;&nbsp;
-      <span>8th Annual</span>
+      <span>8th Annual &middot; 2026 Recap</span>
       <div class="event-presented-rule"></div>
     </div>
     <h1 class="event-title">
-      Run For<em>Recovery</em>
+      You Showed<em>Up.</em>
     </h1>
-    <div class="event-subtitle">5K Turkey Trot &middot; Thanksgiving Morning</div>
-    <div class="event-meta-row">
-      <div class="event-meta-item">
-        <div class="event-meta-label">Date</div>
-        <div class="event-meta-val">Nov 26th</div>
-      </div>
-      <div class="event-meta-item">
-        <div class="event-meta-label">Time</div>
-        <div class="event-meta-val">8 AM</div>
-      </div>
-      <div class="event-meta-item">
-        <div class="event-meta-label">Distance</div>
-        <div class="event-meta-val">5K</div>
-      </div>
-      <div class="event-meta-item">
-        <div class="event-meta-label">Entry</div>
-        <div class="event-meta-val">Free</div>
-      </div>
-    </div>
+    <div class="event-subtitle">Run for Recovery 5K Turkey Trot &middot; Thanksgiving 2026</div>
     <div class="event-hero-btns">
-      <a href="https://bbsturkeytrot.givesmart.com" target="_blank" rel="noopener" class="btn-primary">&#127939; Register Now</a>
-      <a href="#details" class="btn-secondary">Learn More &darr;</a>
+      <a href="#qco" class="btn-primary">Give with Your AZ Tax Credit</a>
+      <a href="#photos" class="btn-secondary">See the Photos &darr;</a>
     </div>
   </div>
 </section>
 
 <!-- TAGLINE -->
 <div class="tagline-band">
-  <p>Run Together. <span>&nbsp;·&nbsp;</span> Give Thanks. <span>&nbsp;·&nbsp;</span> Recover Stronger.</p>
+  <p>Ran Together. <span>&nbsp;·&nbsp;</span> Gave Thanks. <span>&nbsp;·&nbsp;</span> Recovering Stronger.</p>
 </div>
 
-<!-- EVENT DETAILS -->
-<section class="event-details" id="details">
-  <div class="event-details-inner">
+<!-- PHOTOS -->
+<section class="recap-gallery" id="photos">
+  <div class="recap-inner">
+    <div class="section-tag" style="color:var(--teal-bright)">2026 Recap</div>
+    <h2 class="section-title light">Thank You,<br><em style="color:var(--teal-bright);font-style:normal">Phoenix.</em></h2>
+    <p style="color:rgba(255,255,255,.6);font-size:1.05rem;line-height:1.75;font-weight:300;max-width:640px;margin-top:18px">Runners, walkers, families, dogs and a few turkeys. Our 8th Run for Recovery brought the recovery community together on Thanksgiving morning. Every step helped keep our programs free for people in recovery.</p>
+    <div class="recap-grid">
+      <a href="images/rfr-2026/group-start.jpg" class="big"><img src="images/rfr-2026/group-start.jpg" alt="The Run for Recovery crowd lined up at the start" loading="lazy"></a>
+      <a href="images/rfr-2026/runners-start.jpg" class="wide"><img src="images/rfr-2026/runners-start.jpg" alt="Runners and walkers taking off" loading="lazy"></a>
+      <a href="images/rfr-2026/thumbs-up.jpg" class=""><img src="images/rfr-2026/thumbs-up.jpg" alt="A runner giving two thumbs up" loading="lazy"></a>
+      <a href="images/rfr-2026/father-son.jpg" class="tall"><img src="images/rfr-2026/father-son.jpg" alt="A father and son running together" loading="lazy"></a>
+      <a href="images/rfr-2026/walking-crew.jpg" class="wide"><img src="images/rfr-2026/walking-crew.jpg" alt="Friends walking the course together" loading="lazy"></a>
+      <a href="images/rfr-2026/finish-line.jpg" class=""><img src="images/rfr-2026/finish-line.jpg" alt="Two runners crossing the finish arms up" loading="lazy"></a>
+      <a href="images/rfr-2026/flex.jpg" class=""><img src="images/rfr-2026/flex.jpg" alt="A runner flexing in his Turkey Trot shirt" loading="lazy"></a>
+      <a href="images/rfr-2026/medal-cheer.jpg" class="tall"><img src="images/rfr-2026/medal-cheer.jpg" alt="Two finishers celebrating with medals" loading="lazy"></a>
+      <a href="images/rfr-2026/believe-family.jpg" class="big"><img src="images/rfr-2026/believe-family.jpg" alt="Finishers with medals under the BELIEVE wall" loading="lazy"></a>
+      <a href="images/rfr-2026/formerly-intoxicated.jpg" class=""><img src="images/rfr-2026/formerly-intoxicated.jpg" alt="Two friends smiling after the run" loading="lazy"></a>
+      <a href="images/rfr-2026/medal-smile.jpg" class="wide"><img src="images/rfr-2026/medal-smile.jpg" alt="A finisher showing his Barbell Saves medal" loading="lazy"></a>
+      <a href="images/rfr-2026/three-friends.jpg" class=""><img src="images/rfr-2026/three-friends.jpg" alt="Three friends smiling after the run" loading="lazy"></a>
+      <a href="images/rfr-2026/friends-dog.jpg" class="tall"><img src="images/rfr-2026/friends-dog.jpg" alt="Three runners and their dog" loading="lazy"></a>
+      <a href="images/rfr-2026/believe-group.jpg" class="wide"><img src="images/rfr-2026/believe-group.jpg" alt="A group of finishers under the BELIEVE wall" loading="lazy"></a>
+      <a href="images/rfr-2026/hug.jpg" class=""><img src="images/rfr-2026/hug.jpg" alt="Two friends hugging at the gym" loading="lazy"></a>
+      <a href="images/rfr-2026/father-son-2.jpg" class=""><img src="images/rfr-2026/father-son-2.jpg" alt="A dad and his son running side by side" loading="lazy"></a>
+      <a href="images/rfr-2026/believe-solo.jpg" class=""><img src="images/rfr-2026/believe-solo.jpg" alt="A finisher with his medal under the BELIEVE wall" loading="lazy"></a>
+      <a href="images/rfr-2026/check-in.jpg" class="wide"><img src="images/rfr-2026/check-in.jpg" alt="Runners at check-in" loading="lazy"></a>
+      <a href="images/rfr-2026/volunteers.jpg" class=""><img src="images/rfr-2026/volunteers.jpg" alt="Volunteers at the Barbell Saves table" loading="lazy"></a>
+      <a href="images/rfr-2026/believe.jpg" class=""><img src="images/rfr-2026/believe.jpg" alt="A runner in a Believe Achieve Repeat shirt" loading="lazy"></a>
+      <a href="images/rfr-2026/merch-table.jpg" class="wide"><img src="images/rfr-2026/merch-table.jpg" alt="Barbell Saves merch and flyers" loading="lazy"></a>
+    </div>
+  </div>
+</section>
+
+<!-- QCO -->
+<section class="qco-recap" id="qco">
+  <div class="qco-recap-inner">
     <div>
-      <div class="section-tag">About the Event</div>
-      <h2 class="section-title" style="color:var(--iron)">What Is<br>Run for<br>Recovery?</h2>
-      <div class="event-detail-body">
-        <p>Run for Recovery is our <strong>8th annual community 5K</strong> — a Thanksgiving-morning run or walk that brings the Phoenix recovery community together.</p>
-        <p>Every registration raises money to keep Barbell Saves Project programs <strong>free for people in recovery</strong>. No experience needed. Runners, walkers, and families all welcome.</p>
-        <p>Join us <strong>November 26th at 8 AM</strong> at 11042 N 24th Ave, Suite 104, for a morning of movement, community, and gratitude before the holiday.</p>
-      </div>
+      <div class="section-tag">Arizona Tax Credit &middot; QCO</div>
+      <h2 class="section-title" style="color:var(--iron)">Keep the<br>Momentum<br>Going.</h2>
+      <p>The run is over. The work isn't. Arizona lets you send part of your state taxes to us instead. Give to The Barbell Saves Project and claim a <strong>dollar-for-dollar credit</strong> on your Arizona return.</p>
+      <p>Your gift funds <strong>free fitness classes, peer support and recovery housing</strong> for people rebuilding their lives.</p>
     </div>
-    <div class="format-card">
-      <div class="format-card-title">Event Format</div>
-      <div class="format-stat">
-        <div class="format-stat-label">Date &amp; Time</div>
-        <div class="format-stat-val">Nov 26th · 8 AM</div>
-      </div>
-      <div class="format-stat">
-        <div class="format-stat-label">Distance</div>
-        <div class="format-stat-val">5K (3.1 Miles)</div>
-      </div>
-      <div class="format-stat">
-        <div class="format-stat-label">Entry Fee</div>
-        <div class="format-stat-val">Free</div>
-      </div>
-      <div class="format-stat">
-        <div class="format-stat-label">Location</div>
-        <div class="format-stat-val">11042 N 24th Ave, Ste 104</div>
-      </div>
-      <div class="format-stat">
-        <div class="format-stat-label">Cause</div>
-        <div class="format-stat-val">Recovery Programs</div>
-      </div>
-      <div class="format-cta">
-        <a href="https://bbsturkeytrot.givesmart.com" target="_blank" rel="noopener" class="btn-primary" style="width:100%;justify-content:center">Register at bbsturkeytrot.givesmart.com &rarr;</a>
-      </div>
+    <div class="qco-card">
+      <div class="qrow"><span>QCO Code</span><span>22415</span></div>
+      <div class="qrow"><span>Single / HOH</span><span>Up to $506</span></div>
+      <div class="qrow"><span>Married Filing Jointly</span><span>Up to $1,009</span></div>
+      <div class="qrow"><span>2026 Deadline</span><span>April 15, 2027</span></div>
+      <a href="https://igfn.us/form/Rc6W1g" target="_blank" rel="noopener" class="btn-primary">Claim Your AZ Tax Credit &rarr;</a>
+      <p class="qco-fine">2026 tax year limits. Gifts made by April 15, 2027 can be claimed on your 2026 Arizona return using Form 321. The credit can't exceed the Arizona tax you owe. Check with your tax preparer.</p>
     </div>
   </div>
 </section>
 
-<!-- HOW IT WORKS -->
-<section class="how-it-works">
-  <div class="how-inner">
-    <div class="section-tag" style="color:var(--teal-bright)">How It Works</div>
-    <h2 class="section-title light">Simple.<br><em style="color:var(--teal-bright);font-style:normal">Powerful.</em></h2>
-    <div class="how-steps">
-      <div class="how-step">
-        <div class="how-step-num">1</div>
-        <div class="how-step-icon">&#128100;</div>
-        <h3>Register</h3>
-        <p>Sign up individually at bbsturkeytrot.givesmart.com. Registration is free.</p>
-      </div>
-      <div class="how-step">
-        <div class="how-step-num">2</div>
-        <div class="how-step-icon">&#127939;</div>
-        <h3>Run Your 5K</h3>
-        <p>Show up November 26th at 8 AM and run or walk your 5K, rain or shine.</p>
-      </div>
-      <div class="how-step">
-        <div class="how-step-num">3</div>
-        <div class="how-step-icon">&#10084;&#65039;</div>
-        <h3>Change Lives</h3>
-        <p>Every dollar raised keeps Barbell Saves programming free for people in recovery who need it most.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- SPONSORSHIP -->
-<section class="event-partners">
-  <div class="event-partners-inner">
-    <div class="section-tag" style="justify-content:center">Sponsorship</div>
-    <h2 class="section-title" style="color:var(--iron)">Become a<br>Sponsor</h2>
-    <p style="font-size:1.05rem;line-height:1.75;color:#5a5a5a;font-weight:300;margin:20px 0 32px;">Support the Run for Recovery 5K Turkey Trot and help keep our recovery programs free. Sponsorship details are available through our registration page.</p>
-    <a href="https://bbsturkeytrot.givesmart.com" target="_blank" rel="noopener" class="btn-primary">Become a Sponsor &rarr;</a>
-  </div>
-</section>
-
-<!-- REGISTER CTA -->
+<!-- NEXT YEAR -->
 <section class="event-register">
   <div class="event-register-inner">
-    <div class="section-tag">Registration is Open</div>
-    <h2>Register<em>Today</em></h2>
-    <p>Spots are limited. Lace up and join us for a 5K run or walk on November 26th benefiting Barbell Saves Project recovery programs.</p>
+    <div class="section-tag">Thanksgiving 2027</div>
+    <h2>See You<em>Next Year</em></h2>
+    <p>Run for Recovery returns Thanksgiving morning 2027. Want to sponsor or volunteer? Let's talk.</p>
     <div class="event-register-btns">
-      <a href="https://bbsturkeytrot.givesmart.com" target="_blank" rel="noopener" class="btn-event">&#127939; Get Your Tickets</a>
+      <a href="mailto:info@thebarbellsavesproject.org?subject=Run%20for%20Recovery%202027" class="btn-event">Sponsor or Volunteer</a>
       <a href="get-involved.html" class="btn-secondary">Other Ways to Give</a>
     </div>
-    <p style="margin-top:28px;font-size:0.82rem;color:rgba(255,255,255,0.3)">
-      Questions? Email <a href="mailto:info@thebarbellsavesproject.org" style="color:var(--teal-bright);text-decoration:none">info@thebarbellsavesproject.org</a>
-    </p>
   </div>
 </section>
+
+<div class="recap-lb" id="recap-lb"><img alt=""></div>
+<script>
+(function(){var lb=document.getElementById('recap-lb'),im=lb.querySelector('img');
+document.querySelectorAll('.recap-grid a').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();im.src=a.href;im.alt=a.querySelector('img').alt;lb.classList.add('on');});});
+lb.addEventListener('click',function(){lb.classList.remove('on');});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('on');});})();
+</script>
 
 <!-- FOOTER -->
 <footer>
